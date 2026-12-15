@@ -1,10 +1,12 @@
 Hi 👋 My name is Joel Gonzalez
 ==============================
 
-Jr Software Engineer
+Software Engineer
 ----------
 
 *   🌍  I'm based in Puerto Rico
+*   🚀 [My Portfolio Page](https://messiel12pr.github.io/)
+
 
 ### Socials
 
